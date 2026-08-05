@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "leafis_random_things:transmutation_table"
+    },
+    "title": {
+      "translate": "advancements.subliminal_enchants.title"
+    },
+    "description": {
+      "translate": "advancements.subliminal_enchants.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "subliminal_enchants_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "minecraft:story/enchant_item"
+}

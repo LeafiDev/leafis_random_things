@@ -1,0 +1,11 @@
+{
+  "ping": {
+    "subtitle": "subtitles.ping",
+    "sounds": [
+      {
+        "name": "leafis_random_things:ping",
+        "stream": false
+      }
+    ]
+  }
+}

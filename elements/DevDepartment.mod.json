@@ -1,0 +1,10 @@
+{
+  "_fv": 85,
+  "_type": "bannerpattern",
+  "definition": {
+    "texture": "cat",
+    "shieldTexture": "cat_small",
+    "name": "Game Dev Department",
+    "requireItem": false
+  }
+}

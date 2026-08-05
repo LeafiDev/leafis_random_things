@@ -1,0 +1,22 @@
+{
+  "_fv": 85,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Potion of Paralization",
+    "splashName": "Splash Potion of Paralization",
+    "lingeringName": "Lingering Potion of Paralization",
+    "arrowName": "Arrow of Paralization",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Paralyze"
+        },
+        "duration": 120,
+        "infinite": false,
+        "amplifier": 0,
+        "ambient": true,
+        "showParticles": true
+      }
+    ]
+  }
+}

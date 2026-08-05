@@ -1,0 +1,1207 @@
+{
+  "mod_elements": [
+    {
+      "name": "Cling",
+      "type": "enchantment",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cling",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/enchantment/cling.json"
+        ]
+      }
+    },
+    {
+      "name": "ClingClimb",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cling_climb",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/ClingClimbProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "RadialOnBlockRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radial_on_block_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/RadialOnBlockRightclickedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Radial",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radar",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/loot_table/blocks/radar.json",
+          "src/main/java/net/mcreator/leafisrandomthings/block/RadialBlock.java",
+          "src/main/resources/assets/leafis_random_things/blockstates/radar.json",
+          "src/main/resources/assets/leafis_random_things/models/block/radar.json",
+          "src/main/resources/assets/leafis_random_things/models/item/radar.json"
+        ]
+      }
+    },
+    {
+      "name": "Radar",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radar",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/recipe/radar.json",
+          "src/main/resources/data/leafis_random_things/advancement/recipes/radar.json"
+        ]
+      }
+    },
+    {
+      "name": "RadarRevert",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radar_revert",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/advancement/recipes/radar_revert.json",
+          "src/main/resources/data/leafis_random_things/recipe/radar_revert.json"
+        ]
+      }
+    },
+    {
+      "name": "Climb",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "climb",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/advancement/climb.json"
+        ]
+      }
+    },
+    {
+      "name": "Glasses",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glasses",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/item/GlassesItem.java",
+          "src/main/resources/assets/leafis_random_things/models/item/glasses_helmet.json"
+        ]
+      }
+    },
+    {
+      "name": "GlassesMLG",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glasses_mlg",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/leafis_random_things/models/item/glasses_mlg_helmet.json",
+          "src/main/java/net/mcreator/leafisrandomthings/item/GlassesMLGItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Glassescraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glassescraft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/recipe/glassescraft.json"
+        ]
+      }
+    },
+    {
+      "name": "GlassestoMLG",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glassesto_mlg",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/recipe/glassesto_mlg.json"
+        ]
+      }
+    },
+    {
+      "name": "MLGtoGlasses",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ml_gto_glasses",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/recipe/ml_gto_glasses.json"
+        ]
+      }
+    },
+    {
+      "name": "Cool",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cool",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/advancement/cool.json"
+        ]
+      }
+    },
+    {
+      "name": "MoonShoes",
+      "type": "enchantment",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moon_shoes",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/enchantment/moon_shoes.json"
+        ]
+      }
+    },
+    {
+      "name": "MoonShoesEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moon_shoes_effect",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/MoonShoesEffectProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Dash",
+      "type": "enchantment",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dash",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/enchantment/dash.json"
+        ]
+      }
+    },
+    {
+      "name": "DashEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dash_effect",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/DashEffectProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Smile",
+      "type": "bannerpattern",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "smile",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/banner_pattern/smile.json"
+        ]
+      }
+    },
+    {
+      "name": "DevDepartment",
+      "type": "bannerpattern",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dev_department",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/banner_pattern/dev_department.json"
+        ]
+      }
+    },
+    {
+      "name": "Soul",
+      "type": "bannerpattern",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "soul",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/banner_pattern/soul.json"
+        ]
+      }
+    },
+    {
+      "name": "Earl",
+      "type": "painting",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "earl",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/painting_variant/earl.json"
+        ]
+      }
+    },
+    {
+      "name": "EarlToolRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "earl_tool_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/EarlToolRightclickedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "EarlTool",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "earl_tool",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/item/EarlToolItem.java",
+          "src/main/resources/assets/leafis_random_things/models/item/earl_tool.json"
+        ]
+      }
+    },
+    {
+      "name": "EarlGet",
+      "type": "villagertrade",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "earl_get",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "EarlLoot",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "earl_loot",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/loot_table/chests/earl.json"
+        ]
+      }
+    },
+    {
+      "name": "EarlAchievement",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "earl_achievement",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/advancement/earl_achievement.json"
+        ]
+      }
+    },
+    {
+      "name": "EarlAchievement2",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "earl_achievement_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/advancement/earl_achievement_2.json"
+        ]
+      }
+    },
+    {
+      "name": "VerticalVelocity",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vertical_velocity",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/advancement/vertical_velocity.json"
+        ]
+      }
+    },
+    {
+      "name": "A",
+      "type": "itemextension",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "earlextra",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "PortableRadarToolInHandTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "portable_radar_tool_in_hand_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/PortableRadarToolInHandTickProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "PortableRadar",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "portable_radar",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/leafis_random_things/models/item/portable_radar.json",
+          "src/main/java/net/mcreator/leafisrandomthings/item/PortableRadarItem.java"
+        ]
+      }
+    },
+    {
+      "name": "PortRadar",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "port_radar",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/recipe/port_radar.json",
+          "src/main/resources/data/leafis_random_things/advancement/recipes/port_radar.json"
+        ]
+      }
+    },
+    {
+      "name": "RadarPlace",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radar_place",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/advancement/radar_place.json"
+        ]
+      }
+    },
+    {
+      "name": "PortaRadarAchievement",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "porta_radar_achievement",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/advancement/porta_radar_achievement.json"
+        ]
+      }
+    },
+    {
+      "name": "Paralyze",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paralyze",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/potion/ParalyzeMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "Paralyzed",
+      "type": "potion",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paralyzed",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Transmutation",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transmutation",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/client/gui/TransmutationScreen.java",
+          "src/main/java/net/mcreator/leafisrandomthings/network/TransmutationSlotMessage.java",
+          "src/main/java/net/mcreator/leafisrandomthings/world/inventory/TransmutationMenu.java",
+          "src/main/java/net/mcreator/leafisrandomthings/network/TransmutationButtonMessage.java"
+        ]
+      }
+    },
+    {
+      "name": "TransmutationTable",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transmutation_table",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/leafis_random_things/models/item/transmutation_table.json",
+          "src/main/resources/data/leafis_random_things/loot_table/blocks/transmutation_table.json",
+          "src/main/java/net/mcreator/leafisrandomthings/block/entity/TransmutationTableBlockEntity.java",
+          "src/main/resources/assets/leafis_random_things/models/block/transmutation_table.json",
+          "src/main/resources/assets/leafis_random_things/blockstates/transmutation_table.json",
+          "src/main/java/net/mcreator/leafisrandomthings/block/TransmutationTableBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "EnchantmentSynthesis",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "enchantment_synthesis",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "dependency0",
+            "type": "itemstack"
+          },
+          {
+            "name": "dependency1",
+            "type": "itemstack"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/EnchantmentSynthesisProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "CompleteSynthesis",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "complete_synthesis",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/CompleteSynthesisProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Synthesis",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "synthesis",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/SynthesisProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "SubliminalEnchants",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "subliminal_enchants",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/advancement/subliminal_enchants.json"
+        ]
+      }
+    },
+    {
+      "name": "TransmutationTableOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transmutation_table_on_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/TransmutationTableOnTickUpdateProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Synthesistable",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "synthesistable",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/recipe/synthesistable.json",
+          "src/main/resources/data/leafis_random_things/advancement/recipes/synthesistable.json"
+        ]
+      }
+    },
+    {
+      "name": "NumberBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "number_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/block/entity/NumberBlockBlockEntity.java",
+          "src/main/resources/assets/leafis_random_things/models/block/number_block.json",
+          "src/main/resources/assets/leafis_random_things/models/block/number_block_5.json",
+          "src/main/resources/assets/leafis_random_things/models/block/number_block_0.json",
+          "src/main/resources/assets/leafis_random_things/models/block/number_block_4.json",
+          "src/main/resources/assets/leafis_random_things/models/block/number_block_3.json",
+          "src/main/resources/data/leafis_random_things/loot_table/blocks/number_block.json",
+          "src/main/resources/assets/leafis_random_things/models/item/number_block.json",
+          "src/main/resources/assets/leafis_random_things/blockstates/number_block.json",
+          "src/main/resources/assets/leafis_random_things/models/block/number_block_1.json",
+          "src/main/java/net/mcreator/leafisrandomthings/block/NumberBlockBlock.java",
+          "src/main/resources/assets/leafis_random_things/models/block/number_block_2.json"
+        ]
+      }
+    },
+    {
+      "name": "NumberBlockEmittedRedstonePower",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "number_block_emitted_redstone_power",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          }
+        ],
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/NumberBlockEmittedRedstonePowerProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "NumberBlockOnBlockRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "number_block_on_block_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/NumberBlockOnBlockRightclickedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "NumberBlockRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "number_block_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/recipe/number_block_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "NumberBlockAch",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "number_block_ach",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/advancement/number_block_ach.json"
+        ]
+      }
+    },
+    {
+      "name": "AirJump",
+      "type": "enchantment",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "air_jump",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/leafis_random_things/enchantment/air_jump.json"
+        ]
+      }
+    },
+    {
+      "name": "DJumpEffect",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "d_jump_effect",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/procedures/DJumpEffectProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "AirJumpKey",
+      "type": "keybind",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "air_jump_key",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/leafisrandomthings/network/AirJumpKeyMessage.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "dashnumber",
+      "type": "number",
+      "scope": "player_lifetime",
+      "value": "0.0"
+    },
+    {
+      "name": "ValidRecipe",
+      "type": "logic",
+      "scope": "player_persistent",
+      "value": "false"
+    },
+    {
+      "name": "jumpnumber",
+      "type": "number",
+      "scope": "player_lifetime",
+      "value": "0"
+    }
+  ],
+  "sound_elements": [
+    {
+      "name": "ping",
+      "files": [
+        "ping"
+      ],
+      "category": "block",
+      "subtitle": "Radar Ping"
+    }
+  ],
+  "tag_elements": {
+    "ENCHANTMENTS:minecraft:tradeable": [
+      "~CUSTOM:AirJump",
+      "~CUSTOM:Dash",
+      "~CUSTOM:MoonShoes",
+      "~CUSTOM:Cling"
+    ],
+    "ENCHANTMENTS:minecraft:on_random_loot": [
+      "~CUSTOM:AirJump",
+      "~CUSTOM:Dash",
+      "~CUSTOM:MoonShoes",
+      "~CUSTOM:Cling"
+    ],
+    "ENCHANTMENTS:minecraft:non_treasure": [
+      "~CUSTOM:Dash",
+      "~CUSTOM:MoonShoes",
+      "~CUSTOM:Cling"
+    ],
+    "BLOCKS:mod:clingexclude": [
+      "Blocks.ICE",
+      "Blocks.PACKED_ICE",
+      "Blocks.FROSTED_ICE",
+      "Blocks.BLUE_ICE",
+      "Blocks.WATER",
+      "Blocks.LAVA",
+      "Blocks.BUBBLE_COLUMN",
+      "Blocks.AMETHYST_CLUSTER",
+      "Blocks.LARGE_AMETHYST_BUD",
+      "Blocks.MEDIUM_AMETHYST_BUD",
+      "Blocks.SMALL_AMETHYST_BUD",
+      "Blocks.SAPLING#0",
+      "Blocks.SAPLING#1",
+      "Blocks.SAPLING#2",
+      "Blocks.TALLGRASS#1",
+      "Blocks.TALLGRASS#2",
+      "Blocks.YELLOW_FLOWER",
+      "Blocks.RED_FLOWER#0",
+      "Blocks.RED_FLOWER#1",
+      "Blocks.RED_FLOWER#2",
+      "Blocks.RED_FLOWER#3",
+      "Blocks.RED_FLOWER#4",
+      "Blocks.RED_FLOWER#5",
+      "Blocks.RED_FLOWER#6",
+      "Blocks.RED_FLOWER#7",
+      "Blocks.RED_FLOWER#8",
+      "Blocks.CORNFLOWER",
+      "Blocks.LILY_OF_THE_VALLEY",
+      "Blocks.WITHER_ROSE",
+      "Blocks.TORCHFLOWER",
+      "Blocks.PINK_PETALS",
+      "Blocks.DOUBLE_PLANT#0",
+      "Blocks.DOUBLE_PLANT#1",
+      "Blocks.DOUBLE_PLANT#2",
+      "Blocks.DOUBLE_PLANT#3",
+      "Blocks.DOUBLE_PLANT#4",
+      "Blocks.DOUBLE_PLANT#5",
+      "Blocks.PITCHER_PLANT",
+      "Blocks.BROWN_MUSHROOM",
+      "Blocks.RED_MUSHROOM",
+      "Blocks.WARPED_FUNGUS",
+      "Blocks.CRIMSON_FUNGUS",
+      "Blocks.TORCH",
+      "Blocks.WALL_TORCH",
+      "Blocks.SOUL_TORCH",
+      "Blocks.SOUL_WALL_TORCH",
+      "Blocks.FIRE",
+      "Blocks.WHEAT",
+      "Blocks.TRIPWIRE",
+      "Blocks.REDSTONE_TORCH",
+      "Blocks.REDSTONE_WALL_TORCH",
+      "Blocks.POWDER_SNOW",
+      "Blocks.PUMPKIN_STEM",
+      "Blocks.ATTACHED_PUMPKIN_STEM",
+      "Blocks.BEETROOTS",
+      "Blocks.CARROTS",
+      "Blocks.POTATOES",
+      "Blocks.TORCHFLOWER_CROP",
+      "Blocks.PITCHER_CROP",
+      "Blocks.STANDING_BANNER",
+      "Blocks.WHITE_BANNER",
+      "Blocks.ORANGE_BANNER",
+      "Blocks.MAGENTA_BANNER",
+      "Blocks.LIGHT_BLUE_BANNER",
+      "Blocks.YELLOW_BANNER",
+      "Blocks.LIME_BANNER",
+      "Blocks.PINK_BANNER",
+      "Blocks.GRAY_BANNER",
+      "Blocks.LIGHT_GRAY_BANNER",
+      "Blocks.CYAN_BANNER",
+      "Blocks.PURPLE_BANNER",
+      "Blocks.BLUE_BANNER",
+      "Blocks.BROWN_BANNER",
+      "Blocks.GREEN_BANNER",
+      "Blocks.RED_BANNER",
+      "Blocks.BLACK_BANNER",
+      "Blocks.WALL_BANNER",
+      "Blocks.WHITE_WALL_BANNER",
+      "Blocks.ORANGE_WALL_BANNER",
+      "Blocks.MAGENTA_WALL_BANNER",
+      "Blocks.LIGHT_BLUE_WALL_BANNER",
+      "Blocks.YELLOW_WALL_BANNER",
+      "Blocks.LIME_WALL_BANNER",
+      "Blocks.PINK_WALL_BANNER",
+      "Blocks.GRAY_WALL_BANNER",
+      "Blocks.LIGHT_GRAY_WALL_BANNER",
+      "Blocks.CYAN_WALL_BANNER",
+      "Blocks.PURPLE_WALL_BANNER",
+      "Blocks.BLUE_WALL_BANNER",
+      "Blocks.BROWN_WALL_BANNER",
+      "Blocks.GREEN_WALL_BANNER",
+      "Blocks.RED_WALL_BANNER",
+      "Blocks.BLACK_WALL_BANNER",
+      "Blocks.KELP_PLANT",
+      "Blocks.SEAGRASS",
+      "Blocks.TALL_SEAGRASS",
+      "Blocks.SEA_PICKLE",
+      "Blocks.DEAD_TUBE_CORAL",
+      "Blocks.DEAD_BRAIN_CORAL",
+      "Blocks.DEAD_BUBBLE_CORAL",
+      "Blocks.DEAD_FIRE_CORAL",
+      "Blocks.DEAD_HORN_CORAL",
+      "Blocks.TUBE_CORAL",
+      "Blocks.BRAIN_CORAL",
+      "Blocks.BUBBLE_CORAL",
+      "Blocks.FIRE_CORAL",
+      "Blocks.HORN_CORAL",
+      "Blocks.DEAD_TUBE_CORAL_FAN",
+      "Blocks.DEAD_BRAIN_CORAL_FAN",
+      "Blocks.DEAD_BUBBLE_CORAL_FAN",
+      "Blocks.DEAD_FIRE_CORAL_FAN",
+      "Blocks.DEAD_HORN_CORAL_FAN",
+      "Blocks.TUBE_CORAL_FAN",
+      "Blocks.BRAIN_CORAL_FAN",
+      "Blocks.BUBBLE_CORAL_FAN",
+      "Blocks.FIRE_CORAL_FAN",
+      "Blocks.HORN_CORAL_FAN",
+      "Blocks.DEAD_TUBE_CORAL_WALL_FAN",
+      "Blocks.DEAD_BRAIN_CORAL_WALL_FAN",
+      "Blocks.DEAD_BUBBLE_CORAL_WALL_FAN",
+      "Blocks.DEAD_FIRE_CORAL_WALL_FAN",
+      "Blocks.DEAD_HORN_CORAL_WALL_FAN",
+      "Blocks.TUBE_CORAL_WALL_FAN",
+      "Blocks.BRAIN_CORAL_WALL_FAN",
+      "Blocks.BUBBLE_CORAL_WALL_FAN",
+      "Blocks.FIRE_CORAL_WALL_FAN"
+    ],
+    "ITEMS:minecraft:head_armor": [
+      "~CUSTOM:GlassesMLG.helmet",
+      "~CUSTOM:Glasses.helmet"
+    ],
+    "ITEMS:minecraft:piglin_loved": [
+      "~CUSTOM:EarlTool"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:PortableRadar"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:NumberBlock"
+    ],
+    "ENCHANTMENTS:minecraft:treasure": [
+      "~CUSTOM:AirJump"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "enchantment.leafis_random_things.cling": "Cling",
+      "subtitles.ping": "Radar Ping",
+      "block.leafis_random_things.radar": "Block Radar",
+      "advancements.climb.descr": "Climb a wall using the \"Cling\" enhancement",
+      "advancements.climb.title": "Cliff Claws",
+      "item.leafis_random_things.glasses_helmet": "Glasses",
+      "item.leafis_random_things.glasses_mlg_helmet": "Glasses",
+      "advancements.cool.descr": "Make MLG glasses.",
+      "advancements.cool.title": "Cool Guy",
+      "enchantment.leafis_random_things.moon_shoes": "Moon Shoes",
+      "enchantment.leafis_random_things.dash": "Air Dash",
+      "block.leafis_random_things.banner.smile.white": "White Smiley",
+      "block.leafis_random_things.banner.smile.yellow": "Yellow Smiley",
+      "block.leafis_random_things.banner.smile.purple": "Purple Smiley",
+      "block.leafis_random_things.banner.smile.black": "Black Smiley",
+      "block.leafis_random_things.banner.smile.light_gray": "Light Gray Smiley",
+      "block.leafis_random_things.banner.smile.orange": "Orange Smiley",
+      "block.leafis_random_things.banner.smile.cyan": "Cyan Smiley",
+      "block.leafis_random_things.banner.smile.magenta": "Magenta Smiley",
+      "block.leafis_random_things.banner.smile.gray": "Gray Smiley",
+      "block.leafis_random_things.banner.smile.brown": "Brown Smiley",
+      "block.leafis_random_things.banner.smile.pink": "Pink Smiley",
+      "block.leafis_random_things.banner.smile.red": "Red Smiley",
+      "block.leafis_random_things.banner.smile.green": "Green Smiley",
+      "block.leafis_random_things.banner.smile.blue": "Blue Smiley",
+      "block.leafis_random_things.banner.smile.light_blue": "Light Blue Smiley",
+      "block.leafis_random_things.banner.smile.lime": "Lime Smiley",
+      "block.leafis_random_things.banner.dev_department.light_blue": "Light Blue Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.orange": "Orange Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.yellow": "Yellow Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.purple": "Purple Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.light_gray": "Light Gray Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.red": "Red Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.lime": "Lime Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.magenta": "Magenta Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.pink": "Pink Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.blue": "Blue Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.green": "Green Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.gray": "Gray Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.black": "Black Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.white": "White Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.cyan": "Cyan Game Dev Department",
+      "block.leafis_random_things.banner.dev_department.brown": "Brown Game Dev Department",
+      "block.leafis_random_things.banner.soul.red": "Red Soul",
+      "block.leafis_random_things.banner.soul.gray": "Gray Soul",
+      "block.leafis_random_things.banner.soul.cyan": "Cyan Soul",
+      "block.leafis_random_things.banner.soul.black": "Black Soul",
+      "block.leafis_random_things.banner.soul.yellow": "Yellow Soul",
+      "block.leafis_random_things.banner.soul.purple": "Purple Soul",
+      "block.leafis_random_things.banner.soul.white": "White Soul",
+      "block.leafis_random_things.banner.soul.light_blue": "Light Blue Soul",
+      "block.leafis_random_things.banner.soul.magenta": "Magenta Soul",
+      "block.leafis_random_things.banner.soul.blue": "Blue Soul",
+      "block.leafis_random_things.banner.soul.green": "Green Soul",
+      "block.leafis_random_things.banner.soul.pink": "Pink Soul",
+      "block.leafis_random_things.banner.soul.lime": "Lime Soul",
+      "block.leafis_random_things.banner.soul.brown": "Brown Soul",
+      "block.leafis_random_things.banner.soul.orange": "Orange Soul",
+      "block.leafis_random_things.banner.soul.light_gray": "Light Gray Soul",
+      "painting.leafis_random_things.earl.title": "Earl",
+      "painting.leafis_random_things.earl.author": "Leafi",
+      "item.leafis_random_things.earl_tool.description_0": "The legendary dog",
+      "item.leafis_random_things.earl_tool": "Earl",
+      "item.leafis_random_things.earl_tool.description_1": " He does not give a fuck",
+      "advancements.earl_achievement.descr": "Oh no.",
+      "advancements.earl_achievement.title": "Dog",
+      "advancements.earl_achievement_2.descr": "He Teleports.",
+      "advancements.earl_achievement_2.title": "Dog Powers I",
+      "advancements.vertical_velocity.title": "Vertical Velocity",
+      "advancements.vertical_velocity.descr": "Use the \"Air Dash\" enchantment with Elytra",
+      "item.leafis_random_things.portable_radar.description_1": "(Hold in off hand)",
+      "item.leafis_random_things.portable_radar.description_0": "Locates blocks in main hand",
+      "item.leafis_random_things.portable_radar": "Portable Radar",
+      "advancements.radar_place.descr": "Craft and Place a Block Radar",
+      "advancements.radar_place.title": "Cheating The Mines",
+      "advancements.porta_radar_achievement.descr": "Craft a Portable Radar",
+      "advancements.porta_radar_achievement.title": "OPERATION LOCATE",
+      "effect.leafis_random_things.paralyze": "Paralyzed",
+      "item.minecraft.splash_potion.effect.paralyzed": "Splash Potion of Paralization",
+      "item.minecraft.tipped_arrow.effect.paralyzed": "Arrow of Paralization",
+      "item.minecraft.potion.effect.paralyzed": "Potion of Paralization",
+      "item.minecraft.lingering_potion.effect.paralyzed": "Lingering Potion of Paralization",
+      "gui.leafis_random_things.transmutation.button_transfuse": "Transfuse",
+      "gui.leafis_random_things.transmutation.tooltip_items_that_transfuse_become_an_e": "Valid combos make slot 2 object enchanted with effect",
+      "gui.leafis_random_things.transmutation.tooltip_place_items_to_transfuse": "Place items to transfuse, Second slot is item to enchant",
+      "block.leafis_random_things.transmutation_table": "Synthesis Table",
+      "gui.leafis_random_things.transmutation.label_empty": "--\u003e",
+      "gui.leafis_random_things.transmutation.button_synthesize": "Synthesize",
+      "advancements.subliminal_enchants.descr": "Use a Synthesis Table",
+      "advancements.subliminal_enchants.title": "Subliminal Enchants",
+      "biome.leafis_random_things.what": "What",
+      "gui.leafis_random_things.num_block_menu.codeindex_suffix": "",
+      "gui.leafis_random_things.num_block_menu.itemreq": "Item Active",
+      "gui.leafis_random_things.num_block_menu.numreq": "Number Active",
+      "gui.leafis_random_things.num_block_menu.codeindex_prefix": "Number to activate: ",
+      "block.leafis_random_things.number_block": "Number Block",
+      "advancements.number_block_ach.descr": "Set and Lock a number block",
+      "advancements.number_block_ach.title": "Integer Workings",
+      "enchantment.leafis_random_things.air_jump": "Air Jump",
+      "key.leafis_random_things.air_jump_key": "Air Jump"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/resources/data/minecraft/tags/banner_pattern/no_item_required.json",
+      "src/main/java/net/mcreator/leafisrandomthings/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/leafisrandomthings/init/LeafisRandomThingsModScreens.java",
+      "src/main/java/net/mcreator/leafisrandomthings/init/LeafisRandomThingsModMenus.java",
+      "src/main/java/net/mcreator/leafisrandomthings/init/LeafisRandomThingsModFuels.java",
+      "src/main/java/net/mcreator/leafisrandomthings/init/LeafisRandomThingsModKeyMappings.java",
+      "src/main/resources/data/minecraft/tags/painting_variant/placeable.json",
+      "src/main/java/net/mcreator/leafisrandomthings/init/LeafisRandomThingsModMobEffects.java",
+      "src/main/java/net/mcreator/leafisrandomthings/init/LeafisRandomThingsModPotions.java",
+      "src/main/java/net/mcreator/leafisrandomthings/init/LeafisRandomThingsModTrades.java",
+      "src/main/java/net/mcreator/leafisrandomthings/init/LeafisRandomThingsModBlocks.java",
+      "src/main/java/net/mcreator/leafisrandomthings/init/LeafisRandomThingsModBlockEntities.java",
+      "src/main/java/net/mcreator/leafisrandomthings/init/LeafisRandomThingsModItems.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/leafisrandomthings/LeafisRandomThingsMod.java",
+      "src/main/java/net/mcreator/leafisrandomthings/init/LeafisRandomThingsModTabs.java",
+      "src/main/resources/assets/leafis_random_things/sounds.json",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/leafisrandomthings/network/LeafisRandomThingsModVariables.java",
+      "src/main/java/net/mcreator/leafisrandomthings/init/LeafisRandomThingsModSounds.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "leafis_random_things",
+    "modName": "Leafi\u0027s Random Things",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "net.mcreator.leafisrandomthings"
+  },
+  "mcreatorVersion": 202600114619
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "leafis_random_things:block/radarside",
+    "up": "leafis_random_things:block/radartop",
+    "north": "leafis_random_things:block/radarside",
+    "east": "leafis_random_things:block/radarside",
+    "south": "leafis_random_things:block/radarside",
+    "west": "leafis_random_things:block/radarside",
+    "particle": "leafis_random_things:block/radarside"
+  },
+  "render_type": "solid"
+}

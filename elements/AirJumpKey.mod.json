@@ -1,0 +1,12 @@
+{
+  "_fv": 85,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "SPACE",
+    "keyBindingName": "Air Jump",
+    "keyBindingCategoryKey": "movement",
+    "onKeyPressed": {
+      "name": "DJumpEffect"
+    }
+  }
+}

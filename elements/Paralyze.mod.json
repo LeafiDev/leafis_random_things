@@ -1,0 +1,49 @@
+{
+  "_fv": 85,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Paralyzed",
+    "icon": "paralyze",
+    "color": {
+      "value": -9674,
+      "falpha": 0.0
+    },
+    "particle": {
+      "value": "ELECTRIC_SPARK"
+    },
+    "onAddedSound": {
+      "value": "entity.wither.break_block"
+    },
+    "isInstant": false,
+    "mobEffectCategory": "HARMFUL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [
+      {
+        "equipmentSlot": "any",
+        "attribute": {
+          "value": "MOVEMENT_SPEED"
+        },
+        "amount": -999.0,
+        "operation": "ADD_VALUE"
+      },
+      {
+        "equipmentSlot": "any",
+        "attribute": {
+          "value": "ATTACK_SPEED"
+        },
+        "amount": -999.0,
+        "operation": "ADD_VALUE"
+      },
+      {
+        "equipmentSlot": "any",
+        "attribute": {
+          "value": "MAX_ABSORPTION"
+        },
+        "amount": -999.0,
+        "operation": "ADD_VALUE"
+      }
+    ]
+  }
+}

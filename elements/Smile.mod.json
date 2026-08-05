@@ -1,0 +1,10 @@
+{
+  "_fv": 85,
+  "_type": "bannerpattern",
+  "definition": {
+    "texture": "banner_texture_template",
+    "shieldTexture": "shield_texture_template",
+    "name": "Smiley",
+    "requireItem": false
+  }
+}

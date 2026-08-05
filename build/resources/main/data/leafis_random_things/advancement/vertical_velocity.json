@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "leafis_random_things:glasses_mlg_helmet"
+    },
+    "title": {
+      "translate": "advancements.vertical_velocity.title"
+    },
+    "description": {
+      "translate": "advancements.vertical_velocity.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "vertical_velocity_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "minecraft:story/enchant_item"
+}

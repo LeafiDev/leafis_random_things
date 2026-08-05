@@ -1,0 +1,96 @@
+{
+  "_fv": 85,
+  "_type": "item",
+  "definition": {
+    "renderType": 0,
+    "texture": "earl",
+    "customModelName": "Tool",
+    "guiTexture": "earl",
+    "customProperties": {},
+    "states": [],
+    "animations": [],
+    "name": "Earl",
+    "rarity": "EPIC",
+    "creativeTabs": [
+      {
+        "value": "TOOLS"
+      }
+    ],
+    "stackSize": 64,
+    "enchantability": 75,
+    "useDuration": 35,
+    "toolType": 5.0,
+    "damageCount": 0,
+    "recipeRemainder": {
+      "value": ""
+    },
+    "destroyAnyBlock": true,
+    "immuneToFire": true,
+    "isPiglinCurrency": true,
+    "repairItems": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "enableMeleeDamage": true,
+    "damageVsEntity": 10.0,
+    "attackSpeed": 9999.0,
+    "specialInformation": {
+      "fixedValue": [
+        "The legendary dog",
+        " He does not give a fuck"
+      ]
+    },
+    "glowCondition": {
+      "fixedValue": true
+    },
+    "openGUIOnRightClick": {
+      "fixedValue": false
+    },
+    "inventorySize": 9,
+    "inventoryStackSize": 99,
+    "onFinishUsingItem": {
+      "name": "EarlToolRightclicked"
+    },
+    "enableRanged": false,
+    "shootConstantly": false,
+    "rangedItemChargesPower": true,
+    "projectile": {
+      "value": "SpectralArrow"
+    },
+    "projectileDisableAmmoCheck": true,
+    "isFood": false,
+    "nutritionalValue": 4,
+    "saturation": 0.3,
+    "eatResultItem": {
+      "value": ""
+    },
+    "isMeat": false,
+    "isAlwaysEdible": false,
+    "animation": "bow",
+    "isMusicDisc": false,
+    "musicDiscMusic": {
+      "value": ""
+    },
+    "musicDiscDescription": "",
+    "musicDiscLengthInTicks": 100,
+    "musicDiscAnalogOutput": 0,
+    "providedBannerPatterns": [],
+    "attributeModifiers": [
+      {
+        "equipmentSlot": "mainhand",
+        "attribute": {
+          "value": "MAX_HEALTH"
+        },
+        "amount": 10.0,
+        "operation": "ADD_VALUE"
+      },
+      {
+        "equipmentSlot": "mainhand",
+        "attribute": {
+          "value": "MAX_ABSORPTION"
+        },
+        "amount": 25.0,
+        "operation": "ADD_VALUE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+/time set midnight
+/gamerule doDaylightCycle false
+/gamemode survival
+/give @s minecraft:shield
+/summon minecraft:skeleton
+/gamemode creative
+/gamemode survival
+/give @s minecraft:cooked_beef 64
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/give @s leafis_random_things:transmutation_table
+/gamemode survival
+/give @s leafis_random_things:earl_tool
+/gamemode creative
+/give @s leafis_random_things:radar
+/give @s leafis_random_things:number_block
+/give @s leafis_random_things:glasses_helmet
+/give @s leafis_random_things:transmutation_table
+/gamemode survival
+/give @s minecraft:enchanting_table
+/give @s minecraft:emerald 9
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/effect give Dev minecraft:regeneration infinite 255 true
+/gamemode creative
+/gamemode survival
+/effect give Dev minecraft:absorption infinite 255
+/effect give Dev minecraft:absorption infinite 5
+/effect give Dev minecraft:speed infinite 5
+/effect clear Dev minecraft:absorption
+/effect give Dev minecraft:saturation infinite 255 true
+/gamerule keepInventory true
+/tp ~ ~ ~ 0 100 0
+/tp Dev ~ ~ ~ 0 100 0
+/tp Dev 0 100 0
+/give @s minecraft:cooked_beef 2
+/give @s leafis_random_things:golf_ball_spawn_egg
+/gamemode creative
+/gamemode survival

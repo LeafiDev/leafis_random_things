@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "earl_achievement_2_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "leafis_random_things:earl_achievement"
+}

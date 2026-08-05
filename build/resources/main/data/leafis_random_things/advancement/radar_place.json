@@ -1,0 +1,31 @@
+{
+  "display": {
+    "background": "minecraft:textures/block/stone.png",
+    "icon": {
+      "id": "leafis_random_things:radar"
+    },
+    "title": {
+      "translate": "advancements.radar_place.title"
+    },
+    "description": {
+      "translate": "advancements.radar_place.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "radar_place_0": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "leafis_random_things:radar"
+          }
+        ]
+      }
+    }
+  }
+}

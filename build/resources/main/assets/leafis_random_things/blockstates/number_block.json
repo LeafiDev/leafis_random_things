@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "num=0": {
+      "model": "leafis_random_things:block/number_block_0"
+    },
+    "num=1": {
+      "model": "leafis_random_things:block/number_block_1"
+    },
+    "num=2": {
+      "model": "leafis_random_things:block/number_block_2"
+    },
+    "num=3": {
+      "model": "leafis_random_things:block/number_block_3"
+    },
+    "num=4": {
+      "model": "leafis_random_things:block/number_block_4"
+    },
+    "num=5": {
+      "model": "leafis_random_things:block/number_block_5"
+    }
+  }
+}

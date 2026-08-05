@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "leafis_random_things:air_jump",
+    "leafis_random_things:dash",
+    "leafis_random_things:cling",
+    "leafis_random_things:moon_shoes"
+  ]
+}

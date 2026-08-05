@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "leafis_random_things:number_block"
+    },
+    "title": {
+      "translate": "advancements.number_block_ach.title"
+    },
+    "description": {
+      "translate": "advancements.number_block_ach.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "number_block_ach_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "leafis_random_things:portable_radar",
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 5
+  },
+  "parent": "leafis_random_things:radar_place"
+}

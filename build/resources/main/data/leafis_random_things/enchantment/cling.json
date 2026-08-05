@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.leafis_random_things.cling"
+  },
+  "supported_items": "minecraft:air",
+  "weight": 3,
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 6,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 1,
+  "slots": [
+    "feet"
+  ],
+  "exclusive_set": []
+}

@@ -1,0 +1,10 @@
+{
+  "_fv": 85,
+  "_type": "bannerpattern",
+  "definition": {
+    "texture": "soul",
+    "shieldTexture": "soul_small",
+    "name": "Soul",
+    "requireItem": false
+  }
+}

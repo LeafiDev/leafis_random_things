@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "leafis_random_things:blocks/transmutation_table",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "leafis_random_things:transmutation_table"
+        }
+      ]
+    }
+  ]
+}

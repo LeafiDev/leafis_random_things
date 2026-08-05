@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "leafis_random_things:radar"
+    }
+  ],
+  "result": {
+    "id": "minecraft:compass",
+    "count": 1
+  }
+}
