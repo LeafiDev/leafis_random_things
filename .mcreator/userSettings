@@ -4,7 +4,12 @@
   "workspacePanelSortAscending": true,
   "projectBrowserState": {
     "expandedPaths": [
-      "[, Leafi\u0027s Random Things]"
+      "[, Leafi\u0027s Random Things]",
+      "[, Leafi\u0027s Random Things, Source (Gradle)]",
+      "[, Leafi\u0027s Random Things, Source (Gradle), C:\\Users\\vmang\\MCreatorWorkspaces\\leafis_random_things\\src\\main\\java\\net]",
+      "[, Leafi\u0027s Random Things, Source (Gradle), C:\\Users\\vmang\\MCreatorWorkspaces\\leafis_random_things\\src\\main\\java\\net, C:\\Users\\vmang\\MCreatorWorkspaces\\leafis_random_things\\src\\main\\java\\net\\mcreator]",
+      "[, Leafi\u0027s Random Things, Source (Gradle), C:\\Users\\vmang\\MCreatorWorkspaces\\leafis_random_things\\src\\main\\java\\net, C:\\Users\\vmang\\MCreatorWorkspaces\\leafis_random_things\\src\\main\\java\\net\\mcreator, C:\\Users\\vmang\\MCreatorWorkspaces\\leafis_random_things\\src\\main\\java\\net\\mcreator\\leafisrandomthings]",
+      "[, Leafi\u0027s Random Things, Source (Gradle), C:\\Users\\vmang\\MCreatorWorkspaces\\leafis_random_things\\src\\main\\java\\net, C:\\Users\\vmang\\MCreatorWorkspaces\\leafis_random_things\\src\\main\\java\\net\\mcreator, C:\\Users\\vmang\\MCreatorWorkspaces\\leafis_random_things\\src\\main\\java\\net\\mcreator\\leafisrandomthings, C:\\Users\\vmang\\MCreatorWorkspaces\\leafis_random_things\\src\\main\\java\\net\\mcreator\\leafisrandomthings\\procedures]"
     ]
   },
   "leftDockState": {
