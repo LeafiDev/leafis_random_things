@@ -2,7 +2,14 @@
   "description": {
     "translate": "enchantment.leafis_random_things.air_jump"
   },
-  "supported_items": "#minecraft:enchantable/foot_armor",
+  "supported_items": [
+    "minecraft:leather_leggings",
+    "minecraft:chainmail_leggings",
+    "minecraft:iron_leggings",
+    "minecraft:golden_leggings",
+    "minecraft:diamond_leggings",
+    "minecraft:netherite_leggings"
+  ],
   "weight": 10,
   "max_level": 3,
   "min_cost": {

@@ -1,0 +1,17 @@
+{
+  "name": "leafis_random_things:earl_throne_throne",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "leafis_random_things:earlthrone",
+        "projection": "terrain_matching",
+        "processors": {
+          "processors": []
+        }
+      }
+    }
+  ]
+}

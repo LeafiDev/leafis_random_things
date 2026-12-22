@@ -76,7 +76,6 @@ public class EarlToolItem extends Item {
 	public void appendHoverText(ItemStack itemstack, Item.TooltipContext context, List<Component> list, TooltipFlag flag) {
 		super.appendHoverText(itemstack, context, list, flag);
 		list.add(Component.translatable("item.leafis_random_things.earl_tool.description_0"));
-		list.add(Component.translatable("item.leafis_random_things.earl_tool.description_1"));
 	}
 
 	@Override

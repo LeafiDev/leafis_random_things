@@ -1,19 +1,19 @@
 {
-  "leafis_random_things:number_block_ach": {
+  "minecraft:recipes/decorations/crafting_table": {
     "criteria": {
-      "number_block_ach_0": "2026-08-05 01:29:32 -0400"
+      "unlock_right_away": "2026-08-05 01:29:01 -0400"
     },
     "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:plains": "2026-08-05 01:29:02 -0400"
+    },
+    "done": false
   },
   "leafis_random_things:recipes/radar": {
     "criteria": {
       "has_ingredient_2": "2026-08-05 01:29:14 -0400"
-    },
-    "done": true
-  },
-  "leafis_random_things:recipes/port_radar": {
-    "criteria": {
-      "has_ingredient_0": "2026-08-05 01:30:00 -0400"
     },
     "done": true
   },
@@ -23,21 +23,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/diamond_from_smelting_diamond_ore": {
-    "criteria": {
-      "has_diamond_ore": "2026-08-05 01:30:45 -0400"
-    },
-    "done": true
-  },
   "minecraft:recipes/tools/clock": {
     "criteria": {
       "has_redstone": "2026-08-05 01:29:14 -0400"
-    },
-    "done": true
-  },
-  "leafis_random_things:porta_radar_achievement": {
-    "criteria": {
-      "porta_radar_achievement_0": "2026-08-05 01:30:01 -0400"
     },
     "done": true
   },
@@ -53,41 +41,11 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/crafting_table": {
-    "criteria": {
-      "unlock_right_away": "2026-08-05 01:29:01 -0400"
-    },
-    "done": true
-  },
-  "leafis_random_things:radar_place": {
-    "criteria": {
-      "radar_place_0": "2026-08-05 01:30:49 -0400"
-    },
-    "done": true
-  },
-  "leafis_random_things:cool": {
-    "criteria": {
-      "cool_0": "2026-08-05 01:30:21 -0400"
-    },
-    "done": true
-  },
   "minecraft:recipes/redstone/redstone_block": {
     "criteria": {
       "has_redstone": "2026-08-05 01:29:14 -0400"
     },
     "done": true
-  },
-  "minecraft:recipes/misc/diamond_from_blasting_diamond_ore": {
-    "criteria": {
-      "has_diamond_ore": "2026-08-05 01:30:45 -0400"
-    },
-    "done": true
-  },
-  "minecraft:adventure/adventuring_time": {
-    "criteria": {
-      "minecraft:plains": "2026-08-05 01:29:02 -0400"
-    },
-    "done": false
   },
   "minecraft:recipes/redstone/note_block": {
     "criteria": {
@@ -110,6 +68,48 @@
   "minecraft:recipes/redstone/piston": {
     "criteria": {
       "has_redstone": "2026-08-05 01:29:14 -0400"
+    },
+    "done": true
+  },
+  "leafis_random_things:number_block_ach": {
+    "criteria": {
+      "number_block_ach_0": "2026-08-05 01:29:32 -0400"
+    },
+    "done": true
+  },
+  "leafis_random_things:recipes/port_radar": {
+    "criteria": {
+      "has_ingredient_0": "2026-08-05 01:30:00 -0400"
+    },
+    "done": true
+  },
+  "leafis_random_things:porta_radar_achievement": {
+    "criteria": {
+      "porta_radar_achievement_0": "2026-08-05 01:30:01 -0400"
+    },
+    "done": true
+  },
+  "leafis_random_things:cool": {
+    "criteria": {
+      "cool_0": "2026-08-05 01:30:21 -0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond_from_smelting_diamond_ore": {
+    "criteria": {
+      "has_diamond_ore": "2026-08-05 01:30:45 -0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/diamond_from_blasting_diamond_ore": {
+    "criteria": {
+      "has_diamond_ore": "2026-08-05 01:30:45 -0400"
+    },
+    "done": true
+  },
+  "leafis_random_things:radar_place": {
+    "criteria": {
+      "radar_place_0": "2026-08-05 01:30:49 -0400"
     },
     "done": true
   },

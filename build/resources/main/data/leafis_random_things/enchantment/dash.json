@@ -2,7 +2,15 @@
   "description": {
     "translate": "enchantment.leafis_random_things.dash"
   },
-  "supported_items": "#minecraft:enchantable/chest_armor",
+  "supported_items": [
+    "minecraft:leather_chestplate",
+    "minecraft:chainmail_chestplate",
+    "minecraft:iron_chestplate",
+    "minecraft:golden_chestplate",
+    "minecraft:diamond_chestplate",
+    "minecraft:netherite_chestplate",
+    "minecraft:elytra"
+  ],
   "weight": 5,
   "max_level": 1,
   "min_cost": {

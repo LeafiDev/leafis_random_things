@@ -16,9 +16,8 @@ public class ParalyzeMobEffect extends MobEffect {
 	public ParalyzeMobEffect() {
 		super(MobEffectCategory.HARMFUL, -9674);
 		this.withSoundOnAdded(BuiltInRegistries.SOUND_EVENT.get(ResourceLocation.parse("entity.wither.break_block")));
-		this.addAttributeModifier(Attributes.MOVEMENT_SPEED, ResourceLocation.fromNamespaceAndPath(LeafisRandomThingsMod.MODID, "effect.paralyze_0"), -999, AttributeModifier.Operation.ADD_VALUE);
-		this.addAttributeModifier(Attributes.ATTACK_SPEED, ResourceLocation.fromNamespaceAndPath(LeafisRandomThingsMod.MODID, "effect.paralyze_1"), -999, AttributeModifier.Operation.ADD_VALUE);
-		this.addAttributeModifier(Attributes.MAX_ABSORPTION, ResourceLocation.fromNamespaceAndPath(LeafisRandomThingsMod.MODID, "effect.paralyze_2"), -999, AttributeModifier.Operation.ADD_VALUE);
+		this.addAttributeModifier(Attributes.MOVEMENT_SPEED, ResourceLocation.fromNamespaceAndPath(LeafisRandomThingsMod.MODID, "effect.paralyze_0"), 0, AttributeModifier.Operation.ADD_VALUE);
+		this.addAttributeModifier(Attributes.ATTACK_SPEED, ResourceLocation.fromNamespaceAndPath(LeafisRandomThingsMod.MODID, "effect.paralyze_1"), 0, AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL);
 	}
 
 	@Override

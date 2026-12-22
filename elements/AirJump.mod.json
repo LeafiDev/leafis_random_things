@@ -11,7 +11,22 @@
     "incompatibleEnchantments": [],
     "supportedItems": [
       {
-        "value": "TAG:minecraft:enchantable/foot_armor"
+        "value": "Items.LEATHER_LEGGINGS"
+      },
+      {
+        "value": "Items.CHAINMAIL_LEGGINGS"
+      },
+      {
+        "value": "Items.IRON_LEGGINGS"
+      },
+      {
+        "value": "Items.GOLDEN_LEGGINGS"
+      },
+      {
+        "value": "Items.DIAMOND_LEGGINGS"
+      },
+      {
+        "value": "Items.NETHERITE_LEGGINGS"
       }
     ],
     "isTreasureEnchantment": true,

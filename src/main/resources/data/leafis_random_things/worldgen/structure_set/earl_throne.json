@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "leafis_random_things:earl_throne",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 5,
+    "separation": 2,
+    "salt": 1001995444
+  }
+}

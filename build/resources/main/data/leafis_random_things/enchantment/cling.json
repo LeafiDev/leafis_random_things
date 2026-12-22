@@ -2,7 +2,14 @@
   "description": {
     "translate": "enchantment.leafis_random_things.cling"
   },
-  "supported_items": "minecraft:air",
+  "supported_items": [
+    "minecraft:leather_boots",
+    "minecraft:chainmail_boots",
+    "minecraft:iron_boots",
+    "minecraft:golden_boots",
+    "minecraft:diamond_boots",
+    "minecraft:netherite_boots"
+  ],
   "weight": 3,
   "max_level": 1,
   "min_cost": {

@@ -16,6 +16,7 @@ import net.mcreator.leafisrandomthings.item.PortableRadarItem;
 import net.mcreator.leafisrandomthings.item.GlassesMLGItem;
 import net.mcreator.leafisrandomthings.item.GlassesItem;
 import net.mcreator.leafisrandomthings.item.EarlToolItem;
+import net.mcreator.leafisrandomthings.item.EarlDisplayItem;
 import net.mcreator.leafisrandomthings.LeafisRandomThingsMod;
 
 public class LeafisRandomThingsModItems {
@@ -28,6 +29,7 @@ public class LeafisRandomThingsModItems {
 	public static final DeferredItem<Item> TRANSMUTATION_TABLE;
 	public static final DeferredItem<Item> NUMBER_BLOCK;
 	public static final DeferredItem<Item> GOLF_BALL_SPAWN_EGG;
+	public static final DeferredItem<Item> EARL_DISPLAY;
 	static {
 		RADAR = block(LeafisRandomThingsModBlocks.RADAR);
 		GLASSES_HELMET = REGISTRY.register("glasses_helmet", GlassesItem.Helmet::new);
@@ -37,6 +39,7 @@ public class LeafisRandomThingsModItems {
 		TRANSMUTATION_TABLE = block(LeafisRandomThingsModBlocks.TRANSMUTATION_TABLE);
 		NUMBER_BLOCK = block(LeafisRandomThingsModBlocks.NUMBER_BLOCK);
 		GOLF_BALL_SPAWN_EGG = REGISTRY.register("golf_ball_spawn_egg", () -> new DeferredSpawnEggItem(LeafisRandomThingsModEntities.GOLF_BALL, -1, -1, new Item.Properties()));
+		EARL_DISPLAY = REGISTRY.register("earl_display", EarlDisplayItem::new);
 	}
 
 	// Start of user code block custom items

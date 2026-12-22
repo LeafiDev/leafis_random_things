@@ -2,7 +2,14 @@
   "description": {
     "translate": "enchantment.leafis_random_things.moon_shoes"
   },
-  "supported_items": "#minecraft:enchantable/foot_armor",
+  "supported_items": [
+    "minecraft:leather_boots",
+    "minecraft:chainmail_boots",
+    "minecraft:iron_boots",
+    "minecraft:golden_boots",
+    "minecraft:diamond_boots",
+    "minecraft:netherite_boots"
+  ],
   "weight": 2,
   "max_level": 3,
   "min_cost": {

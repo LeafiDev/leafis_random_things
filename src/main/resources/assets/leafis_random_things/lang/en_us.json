@@ -100,5 +100,10 @@
   "enchantment.leafis_random_things.air_jump": "Air Jump",
   "key.leafis_random_things.air_jump_key": "Air Jump",
   "item.leafis_random_things.golf_ball_spawn_egg": "Golf Ball Spawn Egg",
-  "entity.leafis_random_things.golf_ball": "Golf Ball"
+  "entity.leafis_random_things.golf_ball": "Golf Ball",
+  "death.attack.electrecution.item": "%1$s was electrocuted by %2$s using %3$s",
+  "death.attack.electrecution.player": "%1$s was electrocuted whilst trying to escape %2$s",
+  "death.attack.electrecution": "%1$s was electrocuted ",
+  "item.leafis_random_things.earl_display": "Earl Display",
+  "item.leafis_random_things.earl_display.description_0": "You thought it\u0027d be that easy?"
 }
